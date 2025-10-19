@@ -1,0 +1,99 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SpringBootAdminApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.admin.SpringBootAdminApplication",
+            "projectName": "spring-petclinic-admin-server",
+            "vmArgs": "-Dserver.port=9090 -Dcom.sun.management.jmxremote.port=45901 -Dcom.sun.management.jmxremote.rmi.port=45901 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        },
+        {
+            "type": "java",
+            "name": "ApiGatewayApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.api.ApiGatewayApplication",
+            "projectName": "spring-petclinic-api-gateway",
+            "vmArgs": "-Dserver.port=8080 -Dcom.sun.management.jmxremote.port=45902 -Dcom.sun.management.jmxremote.rmi.port=45902 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        },
+        {
+            "type": "java",
+            "name": "ConfigServerApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.config.ConfigServerApplication",
+            "projectName": "spring-petclinic-config-server",
+            "vmArgs": "-Dserver.port=8888 -Dcom.sun.management.jmxremote.port=45903 -Dcom.sun.management.jmxremote.rmi.port=45903 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        },
+        {
+            "type": "java",
+            "name": "CustomersServiceApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.customers.CustomersServiceApplication",
+            "projectName": "spring-petclinic-customers-service",
+            "vmArgs": "-Dserver.port=9080 -Dcom.sun.management.jmxremote.port=45904 -Dcom.sun.management.jmxremote.rmi.port=45904 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        },
+        {
+            "type": "java",
+            "name": "DiscoveryServerApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.discovery.DiscoveryServerApplication",
+            "projectName": "spring-petclinic-discovery-server",
+            "vmArgs": "-Dserver.port=8761 -Dcom.sun.management.jmxremote.port=45905 -Dcom.sun.management.jmxremote.rmi.port=45905 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        },
+        {
+            "type": "java",
+            "name": "GenAIServiceApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.genai.GenAIServiceApplication",
+            "projectName": "spring-petclinic-genai-service",
+            "vmArgs": "-Dserver.port=7080 -Dcom.sun.management.jmxremote.port=45906 -Dcom.sun.management.jmxremote.rmi.port=45906 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        },
+        {
+            "type": "java",
+            "name": "VetsServiceApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.vets.VetsServiceApplication",
+            "projectName": "spring-petclinic-vets-service",
+            "vmArgs": "-Dserver.port=6080 -Dcom.sun.management.jmxremote.port=45907 -Dcom.sun.management.jmxremote.rmi.port=45907 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        },
+        {
+            "type": "java",
+            "name": "VisitsServiceApplication",
+            "request": "launch",
+            "mainClass": "org.springframework.samples.petclinic.visits.VisitsServiceApplication",
+            "projectName": "spring-petclinic-visits-service",
+            "vmArgs": "-Dserver.port=5080 -Dcom.sun.management.jmxremote.port=45908 -Dcom.sun.management.jmxremote.rmi.port=45908 -Dcom.sun.management.jmxremote.local.only=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Djava.rmi.server.hostname=127.0.0.1"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Run All Microservices",
+            "configurations": [
+                "DiscoveryServerApplication",
+                "ConfigServerApplication",
+                "SpringBootAdminApplication",
+                "ApiGatewayApplication",
+                "CustomersServiceApplication",
+                "GenAIServiceApplication",
+                "VetsServiceApplication",
+                "VisitsServiceApplication"
+            ]
+        },
+        {
+            "name": "TK1",
+            "configurations": [
+                "DiscoveryServerApplication",
+                "ConfigServerApplication",
+                "SpringBootAdminApplication",
+                "ApiGatewayApplication",
+                "CustomersServiceApplication",
+                "VetsServiceApplication",
+                "VisitsServiceApplication"
+            ]
+        }
+    ]
+}
